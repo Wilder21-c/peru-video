@@ -1,0 +1,448 @@
+:root {
+  --rojo: #dc3545;
+  --azul: #0d6efd;
+  --oscuro: #212529;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  color: #212529;
+  background-color: #fff;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-size: 16px;
+}
+
+/* BARRA DE NAVEGACIÓN */
+.barra-principal {
+  min-height: 80px;
+  padding: 10px 0;
+  z-index: 1030;
+}
+
+.contenedor-barra {
+  width: 92%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding-left: 0;
+  padding-right: 0;
+}
+
+.logo {
+  display: block;
+  width: 55px;
+  height: 55px;
+  object-fit: contain;
+}
+
+.navbar-nav {
+  gap: 4px;
+}
+
+.navbar-nav .nav-link {
+  font-size: 16px;
+}
+
+.navbar-toggler {
+  width: 58px;
+  height: 44px;
+  border-color: rgba(255, 255, 255, .18);
+  box-shadow: none !important;
+}
+
+.navbar-toggler-icon {
+  width: 30px;
+  height: 30px;
+}
+
+/* PORTADA */
+.portada {
+  position: relative;
+  height: 467px;
+  overflow: hidden;
+  background-image: url("../img/banner.jpg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+.sombra-portada {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, .32);
+}
+
+.tumi-portada {
+  position: absolute;
+  right: 8%;
+  bottom: -92px;
+  height: 552px;
+  width: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 7px 6px rgba(0, 0, 0, .25));
+}
+
+.texto-portada {
+  position: absolute;
+  left: 5%;
+  bottom: 59px;
+  width: 365px;
+  max-width: 48%;
+  color: #fff;
+  z-index: 2;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, .28);
+}
+
+.texto-portada h1 {
+  margin: 0 0 8px;
+  font-size: 32px;
+  line-height: 1.15;
+  font-weight: 700;
+}
+
+.texto-portada p {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.55;
+}
+
+/* NOSOTROS */
+.nosotros {
+  background-color: #fff;
+}
+
+.contenedor-nosotros {
+  width: 85%;
+  max-width: 1120px;
+  min-height: 385px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 55px;
+}
+
+.texto-nosotros h2 {
+  margin: 0 0 10px;
+  color: #111;
+  font-size: 31px;
+  line-height: 1.2;
+  font-weight: 600;
+}
+
+.texto-nosotros p {
+  max-width: 500px;
+  margin: 0;
+  color: #444;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.imagen-nosotros {
+  height: 340px;
+}
+
+.imagen-nosotros img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* IMAGEN DE SACSAYHUAMÁN */
+.seccion-sacsayhuaman {
+  width: 100%;
+  min-height: 280px;
+  padding: 35px 9%;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  background-image: url("../img/Sac2.jpg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+.mensaje-sacsayhuaman {
+  width: 360px;
+  padding: 20px;
+  color: #fff;
+  background-color: var(--azul);
+}
+
+.mensaje-sacsayhuaman p {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.separador-blanco {
+  height: 48px;
+  background-color: #fff;
+}
+
+/* NUESTRO PERSONAL */
+.personal {
+  padding: 45px 0 55px;
+}
+
+.contenedor-personal {
+  width: 92%;
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+.personal h2 {
+  margin: 0 0 15px;
+  color: #fff;
+  text-align: center;
+  font-size: 30px;
+  line-height: 1.25;
+  font-weight: 700;
+}
+
+.equipo {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.tarjeta-personal {
+  width: 100%;
+  max-width: 255px;
+  margin: 0 auto;
+  overflow: hidden;
+  background-color: #fff;
+  border: 1px solid rgba(0, 0, 0, .125);
+  border-radius: 3px;
+}
+
+.tarjeta-personal img {
+  display: block;
+  width: 100%;
+  height: 225px;
+  object-fit: contain;
+}
+
+.contenido-tarjeta {
+  padding: 7px 15px 15px;
+}
+
+.contenido-tarjeta h3 {
+  margin: 0 0 6px;
+  text-align: center;
+  font-size: 25px;
+  line-height: 1.25;
+  font-weight: 400;
+  white-space: nowrap;
+}
+
+.contenido-tarjeta p {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+/* CONTACTO A LA DERECHA */
+.contacto {
+  padding: 50px 0 55px;
+  background-color: #fff;
+}
+
+.contenedor-contacto {
+  width: 88%;
+  max-width: 1150px;
+  min-height: 500px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.8fr 1fr;
+  gap: 70px;
+  align-items: start;
+}
+
+.espacio-contacto {
+  min-height: 450px;
+}
+
+.formulario-contacto {
+  width: 100%;
+}
+
+.formulario-contacto h2 {
+  margin: 0 0 10px;
+  color: #111;
+  font-size: 30px;
+  line-height: 1.25;
+  font-weight: 600;
+}
+
+.campo {
+  margin-bottom: 22px;
+}
+
+.campo label {
+  display: block;
+  margin-bottom: 10px;
+  color: #333;
+  font-size: 16px;
+}
+
+.campo input,
+.campo textarea {
+  width: 100%;
+  padding: 11px 12px;
+  color: #212529;
+  background-color: #fff;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  outline: none;
+  font-family: inherit;
+  font-size: 15px;
+}
+
+.campo input:focus,
+.campo textarea:focus {
+  border-color: #86b7fe;
+  box-shadow: 0 0 0 .2rem rgba(13, 110, 253, .18);
+}
+
+.campo textarea {
+  height: 100px;
+  resize: vertical;
+}
+
+.formulario-contacto button {
+  width: 100%;
+  padding: 12px;
+  color: #fff;
+  background-color: var(--oscuro);
+  border: 0;
+  border-radius: 4px;
+  font-size: 16px;
+}
+
+footer {
+  min-height: 95px;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  text-align: center;
+}
+
+footer p {
+  margin: 0;
+  font-size: 20px;
+  line-height: 1.4;
+}
+
+section[id],
+header[id] {
+  scroll-margin-top: 80px;
+}
+
+/* TABLET */
+@media (max-width: 991.98px) {
+  .contenedor-barra {
+    width: 90%;
+  }
+
+  .navbar-collapse {
+    margin-top: 10px;
+    border-top: 1px solid rgba(255, 255, 255, .15);
+  }
+
+  .navbar-nav {
+    padding: 8px 0 4px;
+  }
+
+  .equipo {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .contenedor-contacto {
+    grid-template-columns: 1.35fr 1fr;
+    gap: 45px;
+  }
+}
+
+/* CELULAR */
+@media (max-width: 767.98px) {
+  .portada {
+    height: 467px;
+  }
+
+  .tumi-portada {
+    right: -5%;
+    bottom: -82px;
+    height: 525px;
+  }
+
+  .texto-portada {
+    width: 350px;
+    max-width: 68%;
+  }
+
+  .contenedor-nosotros {
+    width: 90%;
+    grid-template-columns: 1fr;
+    gap: 25px;
+    padding: 40px 0;
+  }
+
+  .imagen-nosotros {
+    height: 280px;
+  }
+
+  .seccion-sacsayhuaman {
+    min-height: 240px;
+    justify-content: center;
+    padding: 25px;
+  }
+
+  .mensaje-sacsayhuaman {
+    width: 100%;
+    max-width: 360px;
+  }
+
+  .contenedor-contacto {
+    width: 90%;
+    min-height: auto;
+    grid-template-columns: 1fr;
+  }
+
+  .espacio-contacto {
+    display: none;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .tumi-portada {
+    right: -20%;
+    opacity: .92;
+  }
+
+  .texto-portada {
+    max-width: 75%;
+  }
+
+  .equipo {
+    grid-template-columns: 1fr;
+  }
+
+  .personal h2 {
+    font-size: 28px;
+  }
+
+  footer p {
+    font-size: 17px;
+  }
+}

@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nuevo Perú</title>
+  <link rel="stylesheet" href="vendor/bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark bg-danger sticky-top barra-principal">
+    <div class="container-fluid contenedor-barra">
+      <a class="navbar-brand m-0 p-0" href="#inicio" aria-label="Inicio">
+        <img src="img/logo.png" alt="Nuevo Perú" class="logo">
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="menuPrincipal">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#inicio">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#nosotros">Features</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#personal">Pricing</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link disabled" href="#" tabindex="-1" aria-disabled="true">Disabled</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header id="inicio" class="portada">
+    <div class="sombra-portada"></div>
+    <img src="img/tumi.png" alt="Tumi peruano" class="tumi-portada">
+    <div class="texto-portada">
+      <h1>Titulo Importante</h1>
+      <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Voluptate expedita aspernatur laboriosam id temporibus accusamus.</p>
+    </div>
+  </header>
+
+  <main>
+    <section id="nosotros" class="nosotros">
+      <div class="contenedor-nosotros">
+        <div class="texto-nosotros">
+          <h2>Nosotros</h2>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorum pariatur sunt accusamus,
+            earum ut, perspiciatis alias ullam fugiat quisquam commodi eaque voluptate velit ipsam
+            laudantium suscipit? Molestias ipsam odio dolor?
+          </p>
+        </div>
+
+        <div class="imagen-nosotros">
+          <img src="img/cabeza_clava.jpg" alt="Cabeza clava">
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion-sacsayhuaman">
+      <div class="mensaje-sacsayhuaman">
+        <p>
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Saepe dolorum a laudantium,
+          facere dolor libero aliquam consequuntur omnis tempora, quae ullam odit! Quo dolores
+          consequatur reprehenderit quaerat. Molestias, suscipit saepe!
+        </p>
+      </div>
+    </section>
+
+    <div class="separador-blanco"></div>
+
+    <section id="personal" class="personal bg-danger">
+      <div class="contenedor-personal">
+        <h2>NUESTRO PERSONAL</h2>
+
+        <div class="equipo">
+          <article class="tarjeta-personal">
+            <img src="img/user.png" alt="Miguel Pallin">
+            <div class="contenido-tarjeta">
+              <h3>Miguel Pallin</h3>
+              <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Commodi, quod.</p>
+            </div>
+          </article>
+
+          <article class="tarjeta-personal">
+            <img src="img/user.png" alt="Jhon Lopez">
+            <div class="contenido-tarjeta">
+              <h3>Jhon Lopez</h3>
+              <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Commodi, quod.</p>
+            </div>
+          </article>
+
+          <article class="tarjeta-personal">
+            <img src="img/user.png" alt="Martin Salazar">
+            <div class="contenido-tarjeta">
+              <h3>Martin Salazar</h3>
+              <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Commodi, quod.</p>
+            </div>
+          </article>
+
+          <article class="tarjeta-personal">
+            <img src="img/user.png" alt="Mauricio Inglast">
+            <div class="contenido-tarjeta">
+              <h3>Mauricio Inglast</h3>
+              <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Commodi, quod.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto" class="contacto">
+      <div class="contenedor-contacto">
+        <div class="espacio-contacto" aria-hidden="true"></div>
+
+        <div class="formulario-contacto">
+          <h2>Dejanos un Mensaje</h2>
+
+          <form>
+            <div class="campo">
+              <label for="nombres">Apellidos y Nombres</label>
+              <input type="text" id="nombres" placeholder="Ingresa tus Nombres y Apellidos">
+            </div>
+
+            <div class="campo">
+              <label for="direccion">Dirección</label>
+              <input type="text" id="direccion" placeholder="Ingresa tu Dirección">
+            </div>
+
+            <div class="campo">
+              <label for="email">Email</label>
+              <input type="email" id="email" placeholder="Ingresa tu Email">
+            </div>
+
+            <div class="campo">
+              <label for="comentarios">Comentarios</label>
+              <textarea id="comentarios"></textarea>
+            </div>
+
+            <button type="submit">Enviar</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-danger">
+    <p>Todos los Derechos Reservados © Wilder Sánchez</p>
+  </footer>
+
+  <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
