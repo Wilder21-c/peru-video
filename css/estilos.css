@@ -158,16 +158,17 @@ body {
 
 /* IMAGEN DE SACSAYHUAMÁN */
 .seccion-sacsayhuaman {
-  width: 100%;
-  min-height: 280px;
-  padding: 35px 9%;
-  display: flex;
-  justify-content: flex-end;
-  align-items: center;
-  background-image: url("../img/Sac2.jpg");
-  background-repeat: no-repeat;
-  background-position: center;
-  background-size: cover;
+    width: 100%;
+    min-height: 280px;
+    background-image: url("../img/Sac2.jpg");
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding: 35px 9%;
 }
 
 .mensaje-sacsayhuaman {
